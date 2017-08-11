@@ -6,3 +6,4 @@ Which is where I test out creating various bits of markdown or other edit modes 
 ******Bold******
 ___Italic___
 1. Numbered List
+***Bold***

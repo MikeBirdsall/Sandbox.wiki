@@ -8,6 +8,9 @@ Which is where I test out creating various bits of markdown or other edit modes 
 ___Italic___
 
 1. Numbered List
-2.2 Several Levels
-2.1 Auto Numbering
+
+1.1 Several Levels
+
+1.1 Auto Numbering
+
 ***Bold***

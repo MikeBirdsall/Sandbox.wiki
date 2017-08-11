@@ -3,7 +3,11 @@ Which is where I test out creating various bits of markdown or other edit modes 
 * Lists
 * Hmm, how did I get three bullets to start with
 * I'll delete two of them
-******Bold******
+***Bold***
+
 ___Italic___
+
 1. Numbered List
+2.2 Several Levels
+2.1 Auto Numbering
 ***Bold***

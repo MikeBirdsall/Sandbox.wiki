@@ -5,4 +5,4 @@ Which is where I test out creating various bits of markdown or other edit modes 
 * I'll delete two of them
 ******Bold******
 ___Italic___
-1. 1. 1. Numbered List
+1. Numbered List

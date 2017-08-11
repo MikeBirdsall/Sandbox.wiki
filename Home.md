@@ -15,3 +15,4 @@ ___Italic___
 
 ***Bold***
 Link [MyOtherPage]
+[MyOtherPage](MyOtherPage)

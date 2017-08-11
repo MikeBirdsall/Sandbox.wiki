@@ -1,6 +1,8 @@
 Welcome to the Sandbox wiki!
 Which is where I test out creating various bits of markdown or other edit modes and seeing how it works.
-* * * Lists
+* Lists
+* Hmm, how did I get three bullets to start with
+* I'll delete two of them
 ******Bold******
 ___Italic___
 1. 1. 1. Numbered List
